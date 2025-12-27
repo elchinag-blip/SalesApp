@@ -1,0 +1,79 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MS\u0130 KATANA\\Desktop\\Csharp\\Saless\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0CF2FAB4-8554-AF9B-FA28-BDBAFDC69854}|Saless\\Sales.csproj|c:\\users\\ms\u0130 katana\\desktop\\csharp\\saless\\saless\\data\\productcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CF2FAB4-8554-AF9B-FA28-BDBAFDC69854}|Saless\\Sales.csproj|solutionrelative:saless\\data\\productcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CF2FAB4-8554-AF9B-FA28-BDBAFDC69854}|Saless\\Sales.csproj|c:\\users\\ms\u0130 katana\\desktop\\csharp\\saless\\saless\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CF2FAB4-8554-AF9B-FA28-BDBAFDC69854}|Saless\\Sales.csproj|solutionrelative:saless\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0CF2FAB4-8554-AF9B-FA28-BDBAFDC69854}|Saless\\Sales.csproj|c:\\users\\ms\u0130 katana\\desktop\\csharp\\saless\\saless\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0CF2FAB4-8554-AF9B-FA28-BDBAFDC69854}|Saless\\Sales.csproj|solutionrelative:saless\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductContext.cs",
+              "DocumentMoniker": "C:\\Users\\MS\u0130 KATANA\\Desktop\\Csharp\\Saless\\Saless\\Data\\ProductContext.cs",
+              "RelativeDocumentMoniker": "Saless\\Data\\ProductContext.cs",
+              "ToolTip": "C:\\Users\\MS\u0130 KATANA\\Desktop\\Csharp\\Saless\\Saless\\Data\\ProductContext.cs",
+              "RelativeToolTip": "Saless\\Data\\ProductContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwE4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:48:16.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\MS\u0130 KATANA\\Desktop\\Csharp\\Saless\\Saless\\Model\\Product.cs",
+              "RelativeDocumentMoniker": "Saless\\Model\\Product.cs",
+              "ToolTip": "C:\\Users\\MS\u0130 KATANA\\Desktop\\Csharp\\Saless\\Saless\\Model\\Product.cs",
+              "RelativeToolTip": "Saless\\Model\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:44:04.938Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MS\u0130 KATANA\\Desktop\\Csharp\\Saless\\Saless\\Program.cs",
+              "RelativeDocumentMoniker": "Saless\\Program.cs",
+              "ToolTip": "C:\\Users\\MS\u0130 KATANA\\Desktop\\Csharp\\Saless\\Saless\\Program.cs*",
+              "RelativeToolTip": "Saless\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-27T08:43:37.358Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

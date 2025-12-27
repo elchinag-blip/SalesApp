@@ -1,0 +1,15 @@
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\bin\Debug\net10.0\Saless.exe
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\bin\Debug\net10.0\Saless.deps.json
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\bin\Debug\net10.0\Saless.runtimeconfig.json
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\bin\Debug\net10.0\Saless.dll
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\bin\Debug\net10.0\Saless.pdb
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\Saless.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\Saless.AssemblyInfoInputs.cache
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\Saless.AssemblyInfo.cs
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\Saless.csproj.CoreCompileInputs.cache
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\Saless.sourcelink.json
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\Saless.dll
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\refint\Saless.dll
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\Saless.pdb
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\Saless.genruntimeconfig.cache
+C:\Users\MSİ KATANA\Desktop\Csharp\Saless\Saless\obj\Debug\net10.0\ref\Saless.dll
